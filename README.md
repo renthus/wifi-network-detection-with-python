@@ -16,13 +16,11 @@
 
 ## Project Description
 
-This project has a goal the compilation of the many practiced exercises and examples during the process learning.
+This project has a goal to wi-fi detection network with python.
 
 ## Origin of learning
 
 :heavy_check_mark: `Source:` IBSEC
-
-:heavy_check_mark: `Source:` SOLYD
 
 ## Technologies used
 
